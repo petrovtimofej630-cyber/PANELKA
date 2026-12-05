@@ -1,0 +1,12 @@
+Добавь в android/app/src/main/AndroidManifest.xml внутри <manifest>, рядом с другими <uses-permission>:
+
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+
+И в теге <activity ... android:name=".MainActivity"> добавь:
+
+    android:screenOrientation="sensorLandscape"
